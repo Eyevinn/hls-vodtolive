@@ -31,7 +31,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Eyevinn/hls-vodtolive"
+    "url": "git+https://github.com/Eyevinn/hls-vodtolive.git"
   },
   "bugs": {
     "url": "https://github.com/Eyevinn/hls-vodtolive/issues"
